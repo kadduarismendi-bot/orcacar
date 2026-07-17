@@ -1,0 +1,10 @@
+feat: aviso de renovação de plano no painel da oficina
+
+- Novo componente RenewalWarningBanner em subscription-blocked-screen.tsx
+- Aparece automaticamente quando faltam ≤7 dias para o vencimento
+- Visual laranja (3-7 dias) ou vermelho urgente (≤2 dias)
+- Exibe data de vencimento formatada (DD/MM/AAAA)
+- Botão "Renovar →" que abre o checkout do Mercado Pago diretamente
+- Não aparece para assinaturas com prazo > 7 dias ou já vencidas
+  (vencidas já mostram o SubscriptionGraceBanner ou tela de bloqueio)
+- Integrado no painel antes do banner de grace_period existente
